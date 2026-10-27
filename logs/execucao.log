@@ -1,0 +1,58 @@
+2026-10-07 10:52:37,572 - INFO - Início da execução
+2026-10-07 10:52:39,468 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 10:52:39,571 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 10:53:01,807 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 10:53:01,814 - INFO - Execução finalizada com sucesso
+2026-10-07 10:56:35,865 - INFO - Início da execução
+2026-10-07 10:56:37,654 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 10:56:37,734 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 10:57:04,980 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 10:57:04,985 - INFO - Execução finalizada com sucesso
+2026-10-07 11:07:26,377 - INFO - Início da execução
+2026-10-07 11:07:28,212 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 11:07:28,308 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 11:08:13,637 - INFO - Relatório exportado em C:\Users\Ryzen 3\AppData\Local\Temp\desafio_bari_output\relatorio_funil.xlsx
+2026-10-07 11:08:13,642 - INFO - Execução finalizada com sucesso
+2026-10-07 11:09:09,995 - INFO - Início da execução
+2026-10-07 11:09:12,963 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 11:09:13,112 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 11:09:47,862 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 11:09:47,867 - INFO - Execução finalizada com sucesso
+2026-10-07 11:16:18,630 - INFO - Início da execução
+2026-10-07 11:16:22,256 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 11:16:22,517 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 11:18:39,665 - INFO - Início da execução
+2026-10-07 11:18:41,472 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 11:18:41,729 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 11:19:09,259 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 11:19:09,262 - INFO - Execução finalizada com sucesso
+2026-10-07 11:53:44,587 - INFO - Início da execução
+2026-10-07 11:53:46,351 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 11:53:46,449 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 11:54:08,639 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 11:54:08,639 - INFO - Execução finalizada com sucesso
+2026-10-07 12:07:36,963 - INFO - Início da execução
+2026-10-07 12:07:39,025 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 12:07:39,297 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 12:08:18,665 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 12:08:18,689 - INFO - Execução finalizada com sucesso
+2026-10-07 12:13:14,575 - INFO - Início da execução
+2026-10-07 12:13:15,723 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-07 12:13:15,834 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-07 12:13:33,007 - INFO - Relatório exportado em C:\desafio-bari\output\relatorio_funil.xlsx
+2026-10-07 12:13:33,011 - INFO - Execução finalizada com sucesso
+2026-10-14 12:20:05,343 - INFO - Início da execução
+2026-10-14 12:20:06,716 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-14 12:20:06,857 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-14 12:20:37,195 - INFO - Relatório exportado em C:\Murillo Dias Caetano.  Entrega do desafio prático — AI & Data Lab Bari\output\relatorio_funil.xlsx
+2026-10-14 12:20:37,201 - INFO - Execução finalizada com sucesso
+2026-10-14 13:17:52,252 - INFO - Início da execução
+2026-10-14 13:17:53,369 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-14 13:17:53,492 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-14 13:18:13,291 - INFO - Relatório exportado em C:\Murillo Dias Caetano.  Entrega do desafio prático — AI & Data Lab Bari\output\relatorio_funil.xlsx
+2026-10-14 13:18:13,296 - INFO - Execução finalizada com sucesso
+2026-10-14 15:51:29,419 - INFO - Início da execução
+2026-10-14 15:51:32,727 - INFO - Resumo: {'registros_apos_tratamento': 5865, 'conversao_geral': 0.19232736572890025, 'ltv_acima_60': 0.15413469735720375, 'contratadas_com_ltv_acima_60': 109, 'perdidas_definitivas': 2236, 'em_andamento': 2501, 'status_nao_classificado': 0, 'perda_etapa_3': 442157182.21000004, 'canal_correspondente_conversao': 0.13706207744314688}
+2026-10-14 15:51:33,103 - INFO - Resumo de qualidade: {'contratada_ltv_acima_60': 109, 'assinatura_antes_entrada': 1, 'idade_menor_18': 1, 'etapa_fora_dicionario': 1}
+2026-10-14 15:52:27,845 - INFO - Relatório exportado em C:\Murillo Dias Caetano.  Entrega do desafio prático — AI & Data Lab Bari\output\relatorio_funil.xlsx
+2026-10-14 15:52:27,857 - INFO - Execução finalizada com sucesso

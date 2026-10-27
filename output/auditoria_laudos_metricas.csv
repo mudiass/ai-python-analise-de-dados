@@ -1,0 +1,3 @@
+﻿campo;metodo_extracao;modelo_ia;valores_auditados;acertos_exatos;casos_presentes_na_fonte;valores_extraidos;verdadeiros_positivos;falsos_positivos;falsos_negativos;acuracia_exata;precisao_exata;recall_exato;f1_exato
+ano_construcao;regex;não informado;17;17;12;12;12;0;0;1,0;1,0;1,0;1,0
+area_terreno_m2;regex;não informado;17;17;9;9;9;0;0;1,0;1,0;1,0;1,0
